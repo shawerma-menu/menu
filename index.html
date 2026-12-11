@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10100f">
+  <meta name="description" content="شاورما الحلوين | المنيو">
+  <title>شاورما الحلوين | المنيو</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <filter id="smoke-warp" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.006 0.014" numOctaves="2" seed="4" result="n">
+        <animate attributeName="baseFrequency" dur="22s" values="0.006 0.014;0.010 0.010;0.006 0.014" repeatCount="indefinite"/>
+      </feTurbulence>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="44" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </svg>
+  <div class="intro-screen" id="intro-screen" aria-hidden="true">
+    <img src="images/logo.webp" alt="" class="intro-logo">
+  </div>
+
+  <header class="hero" id="home">
+    <div class="brand">
+      <img class="brand-logo" src="images/logo.webp" alt="شعار شاورما الحلوين">
+      <div class="brand-copy">
+        <span class="brand-name">شاورما الحلوين</span>
+      </div>
+    </div>
+
+    <div class="hero-content">
+      <h1>يا هلا بالحلوين</h1>
+      <div class="hero-showcase" aria-label="سيخ شاورما طازج مع دخان حقيقي يطلع منه">
+        <canvas class="smoke-canvas smoke-back" aria-hidden="true"></canvas>
+        <img class="rotisserie-backdrop" src="images/shawarma-spit-cutout.png" alt="سيخ شاورما دجاج طازج">
+        <canvas class="smoke-canvas smoke-front" aria-hidden="true"></canvas>
+      </div>
+    </div>
+    <a class="scroll-hint" href="#menu" aria-label="اسكرول لتحت عشان تشوف المنيو">
+        <span>اسحب لتحت عشان تشوف المنيو</span>
+        <span class="scroll-chevron" aria-hidden="true">⌄</span>
+      </a>
+    <span class="hero-glow glow-one"></span>
+    <span class="hero-glow glow-two"></span>
+  </header>
+
+  <main>
+    <section class="menu-section" id="menu">
+      <p class="section-kicker">منيو شاورما الحلوين</p>
+      <h2 class="section-title">الوجبات العربية</h2>
+     
+
+      <div class="menu-grid arabic-meals">
+        <!-- 01: Classic -->
+        <article class="menu-card meal-card" data-meal="classic">
+          <div class="meal-image scene scene-classic" aria-label="وجبة شاورما الحلوين الكلاسيك">
+            <span class="scene-halo"></span>
+            <img class="meal-box" src="images/01_meal_box_reference.png" alt="بوكس وجبة الصحن العربي">
+            <div class="shawarma-cuts" aria-hidden="true">
+              <img class="cut cut-a" src="images/02_shawarma_piece_1.png" alt="">
+              <img class="cut cut-b" src="images/03_shawarma_piece_2.png" alt="">
+              <img class="cut cut-c" src="images/04_shawarma_piece_3.png" alt="">
+              <img class="cut cut-d" src="images/05_shawarma_piece_4.png" alt="">
+            </div>
+            <img class="ingredient fries-main" src="images/13_fries_pile.png" alt="بطاطس مقلية">
+            <img class="ingredient garlic-main" src="images/08_garlic_sauce_cup.png" alt="صوص الثوم">
+            <div class="cola-wrap"><img class="ingredient drink-main" src="images/07_coca_cola_can.png" alt="كوكاكولا"><span class="cola-bubbles"></span></div>
+            <span class="ingredient-action classic-glint"></span>
+           
+          </div>
+          <div class="meal-card-content">
+            <span class="meal-number">01</span>
+            <h3>شاورما الحلوين</h3>
+            
+            <ul class="meal-ingredients">
+              <li>4 قطع شاورما دجاج</li><li>بطاطس مقلية</li>
+              <li>كوكاكولا</li><li>صوص الثوم</li>
+            </ul>
+            <div class="meal-bottom"><span class="price">21 <small>ريال</small></span><span class="meal-tag">كلاسيك</span></div>
+          </div>
+        </article>
+
+        <!-- 02: Spicy -->
+        <article class="menu-card meal-card" data-meal="spicy">
+          <div class="meal-image scene scene-spicy" aria-label="وجبة شاورما الحلوين سبايسي">
+            <span class="scene-halo"></span>
+            <img class="meal-box" src="images/01_meal_box_reference.png" alt="بوكس وجبة الصحن العربي">
+            <div class="shawarma-cuts" aria-hidden="true">
+              <img class="cut cut-a" src="images/02_shawarma_piece_1.png" alt="">
+              <img class="cut cut-b" src="images/03_shawarma_piece_2.png" alt="">
+              <img class="cut cut-c" src="images/04_shawarma_piece_3.png" alt="">
+              <img class="cut cut-d" src="images/05_shawarma_piece_4.png" alt="">
+            </div>
+            <img class="ingredient fries-main" src="images/13_fries_pile.png" alt="بطاطس مقلية">
+            <img class="ingredient garlic-main" src="images/08_garlic_sauce_cup.png" alt="صوص الثوم">
+            <div class="cola-wrap"><img class="ingredient drink-main" src="images/07_coca_cola_can.png" alt="كوكاكولا"><span class="cola-bubbles"></span></div>
+            <img class="ingredient chili-main" src="images/15_chili_peppers.png" alt="فلفل حار">
+            <span class="heat-wave heat-one"></span><span class="heat-wave heat-two"></span>
+          </div>
+          <div class="meal-card-content">
+            <span class="meal-number">02</span>
+            <h3>شاورما الحلوين سبايسي</h3>
+            
+            <ul class="meal-ingredients">
+              <li>4 قطع شاورما دجاج سبايسي</li><li>بطاطس مقلية</li>
+              <li>كوكاكولا</li><li>صوص الثوم</li>
+            </ul>
+            <div class="meal-bottom"><span class="price">22 <small>ريال</small></span><span class="meal-tag spicy">سبايسي</span></div>
+          </div>
+        </article>
+
+        <!-- 03: Cheese -->
+        <article class="menu-card meal-card" data-meal="cheese">
+          <div class="meal-image scene scene-cheese" aria-label="وجبة شاورما الحلوين بالجبن">
+            <span class="scene-halo"></span>
+            <img class="meal-box" src="images/01_meal_box_reference.png" alt="بوكس وجبة الصحن العربي">
+            <div class="shawarma-cuts" aria-hidden="true">
+              <img class="cut cut-a" src="images/02_shawarma_piece_1.png" alt="">
+              <img class="cut cut-b" src="images/03_shawarma_piece_2.png" alt="">
+              <img class="cut cut-c" src="images/04_shawarma_piece_3.png" alt="">
+              <img class="cut cut-d" src="images/05_shawarma_piece_4.png" alt="">
+            </div>
+            <img class="ingredient cheese-splash" src="images/11_melted_cheese_splash.png" alt="جبنة سايحة">
+            <img class="ingredient cheese-cup" src="images/09_cheese_sauce_cup.png" alt="صوص الجبنة">
+            <img class="ingredient fries-main" src="images/13_fries_pile.png" alt="بطاطس مقلية">
+            <img class="ingredient garlic-main" src="images/08_garlic_sauce_cup.png" alt="صوص الثوم">
+            <div class="cola-wrap"><img class="ingredient drink-main" src="images/07_coca_cola_can.png" alt="كوكاكولا"><span class="cola-bubbles"></span></div>
+            <span class="cheese-drip"></span>
+          
+          </div>
+          <div class="meal-card-content">
+            <span class="meal-number">03</span>
+            <h3>شاورما الحلوين مع الجبن</h3>
+            <p class="meal-description">شاورما دجاج مع لمسة جبن لذيذة.</p>
+            <ul class="meal-ingredients">
+              <li>4 قطع شاورما دجاج مع الجبن</li><li>بطاطس مقلية</li>
+              <li>كوكاكولا</li><li>صوص الثوم</li>
+            </ul>
+            <div class="meal-bottom"><span class="price">23 <small>ريال</small></span><span class="meal-tag cheese">بالجبن</span></div>
+          </div>
+        </article>
+
+        <!-- 04: Spicy cheese -->
+        <article class="menu-card meal-card" data-meal="spicy-cheese">
+          <div class="meal-image scene scene-spicy-cheese" aria-label="وجبة شاورما الحلوين سبايسي بالجبن">
+            <span class="scene-halo"></span>
+            <img class="meal-box" src="images/01_meal_box_reference.png" alt="بوكس وجبة الصحن العربي">
+            <div class="shawarma-cuts" aria-hidden="true">
+              <img class="cut cut-a" src="images/02_shawarma_piece_1.png" alt="">
+              <img class="cut cut-b" src="images/03_shawarma_piece_2.png" alt="">
+              <img class="cut cut-c" src="images/04_shawarma_piece_3.png" alt="">
+              <img class="cut cut-d" src="images/05_shawarma_piece_4.png" alt="">
+            </div>
+            <img class="ingredient cheese-splash" src="images/11_melted_cheese_splash.png" alt="جبنة سايحة">
+            <img class="ingredient cheese-cup" src="images/09_cheese_sauce_cup.png" alt="صوص الجبنة">
+            <img class="ingredient fries-main" src="images/13_fries_pile.png" alt="بطاطس مقلية">
+            <img class="ingredient garlic-main" src="images/08_garlic_sauce_cup.png" alt="صوص الثوم">
+            <div class="cola-wrap"><img class="ingredient drink-main" src="images/07_coca_cola_can.png" alt="كوكاكولا"><span class="cola-bubbles"></span></div>
+            <img class="ingredient chili-main" src="images/15_chili_peppers.png" alt="فلفل حار">
+            <span class="heat-wave heat-one"></span><span class="heat-wave heat-two"></span>
+            <span class="cheese-drip"></span>
+          </div>
+          <div class="meal-card-content">
+            <span class="meal-number">04</span>
+            <h3>شاورما الحلوين سبايسي مع الجبن</h3>
+            <p class="meal-description">حرارة السبايسي مع طعم الجبن.</p>
+            <ul class="meal-ingredients">
+              <li>4 قطع شاورما دجاج سبايسي مع الجبن</li><li>بطاطس مقلية</li>
+              <li>كوكاكولا</li><li>صوص الثوم</li>
+            </ul>
+            <div class="meal-bottom"><span class="price">24 <small>ريال</small></span><span class="meal-tag spicy">سبايسي بالجبن</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="details-section rocket-section" id="rocket-details">
+      <p class="section-kicker">لعشاق الساندوتشات</p>
+      <h2 class="section-title">شاورما الصاروخ</h2>
+      <p class="section-description">حجم على كيفك، وطعم يستاهل التجربة.</p>
+      <div class="rocket-layout">
+        <div class="rocket-visual">
+          <span class="rocket-aura"></span>
+          <img id="rocket-product" src="images/shawarma-rocket.webp" alt="شاورما الصاروخ">
+          <img class="rocket-fry" src="images/13_fries_pile.png" alt="">
+          <img class="rocket-garlic" src="images/garlic-sauce.webp" alt="">
+        </div>
+        <div class="rocket-info">
+          <h3 class="size-heading">اختار حجمك</h3>
+          <div class="size-options">
+            <button class="size-btn" data-size="small" data-price="12" aria-pressed="false" type="button">صغير</button>
+            <button class="size-btn active" data-size="medium" data-price="15" aria-pressed="true" type="button">وسط</button>
+            <button class="size-btn" data-size="large" data-price="18" aria-pressed="false" type="button">كبير</button>
+          </div>
+          <div class="rocket-price"><span id="rocket-price">15</span> <small>ريال</small></div>
+          <p class="price-note">أسعار الصاروخ المعروضة مبدئية وقابلة للتعديل.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <img src="images/logo.webp" alt="شعار شاورما الحلوين">
+    <h3>شاورما الحلوين</h3>
+    <p>يا هلا بالحلوين، نورتوا!</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
